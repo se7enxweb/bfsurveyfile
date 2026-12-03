@@ -1,7 +1,10 @@
 {
     "name": "opencontent/bfsurveyfile",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "require": {
         "ezsystems/ezpublish-legacy-installer": "*"
+    },
+    "extra": {
+        "exponential": { "status": "approved" }
     }
 }

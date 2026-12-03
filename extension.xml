@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="bfsurveyfile">
+    <metadata>
+        <name>bfsurveyfile</name>
+        <version>2.1.3</version>
+        <status>approved</status>
+        <copyright>Copyright (C) Opencontent; Copyright (C) 2026 7x</copyright>
+        <license>as stated by the original authors</license>
+        <info_url>https://github.com/se7enxweb/bfsurveyfile</info_url>
+    </metadata>
+</extension>

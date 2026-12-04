@@ -1,5 +1,7 @@
 {
-    "name": "opencontent/bfsurveyfile",
+    "name": "se7enxweb/bfsurveyfile",
+    "description": "Adds a file upload question type to Exponential surveys built with ezsurvey.",
+    "license": "GPL-2.0-only",
     "type": "exponential-extension",
     "require": {
         "ezsystems/ezpublish-legacy-installer": "*"
